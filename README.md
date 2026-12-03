@@ -18,7 +18,7 @@ A new flutter for using Foxit PDF SDK to open a pdf document.
 		For Android  >= 6.2.1, After v7.2 only support AndroidX versions.
 		For IOS >= 7.1
     
--  Flutter >= 1.0.0
+-  Flutter >= 3.29.2 (Dart SDK >= 3.7.2)
 
 ## Installation
 
@@ -26,7 +26,7 @@ A new flutter for using Foxit PDF SDK to open a pdf document.
 
 1. Follow the Flutter getting started guides to [install](https://flutter.io/docs/get-started/install), [set up an editor](https://flutter.io/docs/get-started/editor), and [create a Flutter Project.](https://flutter.io/docs/get-started/test-drive?tab=terminal#create-app) , assume you create `testflutter` as your project.
 
-2. Download [Foxit PDF SDK for Android](https://developers.foxitsoftware.com/pdf-sdk/android/) package, extract it, and copy the following files (libraries and licenses) in the "libs" folder of the extracted package to `testflutter\android\libs` directory:
+2. Download [Foxit PDF SDK for Android](https://developers.foxit.com/products/android/) package, extract it, and copy the following files (libraries and licenses) in the "libs" folder of the extracted package to `testflutter\android\libs` directory:
 
 		FoxitRDK.aar
 		FoxitRDKUIExtensions.aar
@@ -101,7 +101,7 @@ If you are editing the Kotlin DSL (build.gradle.kts), use this:
 
 1. Follow the Flutter getting started guides to [install](https://flutter.io/docs/get-started/install), [set up an editor](https://flutter.io/docs/get-started/editor), and [create a Flutter Project.](https://flutter.io/docs/get-started/test-drive?tab=terminal#create-app) , assume you create `testflutter` as your project.
 
-2. Download [Foxit PDF SDK for IOS](https://developers.foxitsoftware.com/pdf-sdk/ios/) package, extract it, and copy the following files (libraries and licenses) in the "libs" folder of the extracted package to `testflutter\ios\libs` directory:
+2. Download [Foxit PDF SDK for IOS](https://developers.foxit.com/products/ios/) package, extract it, and copy the following files (libraries and licenses) in the "libs" folder of the extracted package to `testflutter\ios\libs` directory:
 
         FoxitRDK.framework
         uiextensionsDynamic.framework
